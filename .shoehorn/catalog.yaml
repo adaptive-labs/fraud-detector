@@ -1,0 +1,26 @@
+schemaVersion: 1
+service:
+  id: fraud-detector
+  name: Fraud Detector
+  type: service
+  tier: high
+  description: Scores transactions for fraud risk in real time.
+lifecycle: production
+tags:
+- adaptive-labs
+- payments
+owner:
+- type: team
+  id: payments
+links:
+- name: Runbook
+  url: ./docs/runbook.md
+- name: Onboarding
+  url: ./docs/onboarding.md
+integrations:
+  licenses:
+  - title: DataRobot
+    vendor: DataRobot
+    expires: '2026-09-06'
+    seats: 4
+    cost: $75000/year
